@@ -24,7 +24,11 @@ echo ""
 echo "=== Run at $(date -u '+%Y-%m-%d %H:%M:%S UTC') ==="
 
 # Update prices — this generates ../data/fuel-prices.json
-npm run update-prices
+# `false` triggers the ERR trap above, which pings healthchecks.io and exits.
+npm run update-prices || {
+  osascript -e 'display notification "Price fetch failed — check logs" with title "Next Services" sound name "Basso"' 2>/dev/null || true
+  false
+}
 
 cd ..
 
