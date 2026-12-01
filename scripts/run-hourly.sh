@@ -16,6 +16,10 @@ trap 'curl -fsS --retry 3 "$HEALTHCHECK_URL/fail" > /dev/null 2>&1; exit 1' ERR
 # Move to the scripts directory. All paths are relative to this location.
 cd "$(dirname "$0")"
 
+# Keep the Mac awake until this script exits (or 15 minutes pass, in case it
+# hangs). -s only applies on mains power. Harmless where caffeinate is missing.
+caffeinate -is -t 900 -w $$ > /dev/null 2>&1 &
+
 # Log everything to a rolling log file so we can debug when things break.
 LOG_FILE="$HOME/next-services-pipeline.log"
 exec > >(tee -a "$LOG_FILE") 2>&1
