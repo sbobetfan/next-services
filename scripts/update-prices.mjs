@@ -20,10 +20,56 @@ if (!CLIENT_ID || !CLIENT_SECRET) {
     process.exit(1);
 }
 
+const MAX_ATTEMPTS = 4;
+const REQUEST_TIMEOUT_MS = 60_000;
+const RETRY_BASE_MS = 2_000;
+
+// fetch() hides the real reason for a network failure in err.cause (which can
+// be nested, or an AggregateError when several addresses were tried).
+function describeError(err) {
+    const parts = [];
+    for (let e = err; e; e = e.cause) {
+        const text = e.message || e.name || String(e);
+        parts.push(e.code && !text.includes(e.code) ? `${text} [${e.code}]` : text);
+        for (const inner of e.errors ?? []) {
+            parts.push(inner.message || String(inner));
+        }
+    }
+    return parts.join(' ← ');
+}
+
+// Fetches a URL and reads its body, retrying network errors, timeouts, 429s
+// and 5xxs with increasing delays. Other statuses go straight to the caller.
+async function fetchWithRetry(url, options) {
+    for (let attempt = 1; ; attempt++) {
+        let reason;
+        try {
+            const response = await fetch(url, {
+                ...options,
+                signal: AbortSignal.timeout(REQUEST_TIMEOUT_MS),
+            });
+            // Read the body here so a connection dropped mid-body is retried too.
+            const body = await response.text();
+            const retryable = response.status === 429 || response.status >= 500;
+            if (!retryable || attempt === MAX_ATTEMPTS) {
+                return { response, body };
+            }
+            reason = `HTTP ${response.status}`;
+        } catch (err) {
+            if (attempt === MAX_ATTEMPTS) throw err;
+            reason = describeError(err);
+        }
+
+        const delay = RETRY_BASE_MS * 2 ** (attempt - 1);
+        console.log(`\n   ⚠️ Attempt ${attempt} of ${MAX_ATTEMPTS} failed: ${reason}. Retrying in ${delay / 1000}s...`);
+        await new Promise(r => setTimeout(r, delay));
+    }
+}
+
 async function getAccessToken() {
     console.log('🔑 Requesting access token...');
 
-    const response = await fetch(`${BASE_URL}/api/v1/oauth/generate_access_token`, {
+    const { response, body } = await fetchWithRetry(`${BASE_URL}/api/v1/oauth/generate_access_token`, {
         method: 'POST',
         headers: {
             'Content-Type': 'application/json',
@@ -36,14 +82,13 @@ async function getAccessToken() {
     });
 
     if (!response.ok) {
-        const body = await response.text();
         const headers = Object.fromEntries(response.headers.entries());
         console.error('Response headers:', JSON.stringify(headers, null, 2));
         console.error('Response body:', body);
         throw new Error(`Token request failed: ${response.status} ${response.statusText}`);
     }
 
-    const data = await response.json();
+    const data = JSON.parse(body);
     if (!data.success || !data.data?.access_token) {
         throw new Error(`Token response malformed: ${JSON.stringify(data)}`);
     }
@@ -54,7 +99,7 @@ async function getAccessToken() {
 
 async function fetchBatch(token, path, batchNumber) {
     const url = `${BASE_URL}${path}?batch-number=${batchNumber}`;
-    const response = await fetch(url, {
+    const { response, body } = await fetchWithRetry(url, {
         headers: { 'Authorization': `Bearer ${token}` },
     });
 
@@ -63,12 +108,12 @@ async function fetchBatch(token, path, batchNumber) {
         if (response.status === 404) {
             return { done: true, status: 404 };
         }
-        // Any other error is transient (503, 502, timeout, etc.)
+        // Any other error has either outlasted the retries or isn't retryable.
         // Throw so main() can abort without wiping the JSON.
         throw new Error(`Batch ${batchNumber} failed with HTTP ${response.status}`);
     }
 
-    const data = await response.json();
+    const data = JSON.parse(body);
 
     if (data && data.success === false) {
         return { done: true };
@@ -279,6 +324,6 @@ async function main() {
 }
 
 main().catch(err => {
-    console.error('❌ Error:', err.message);
+    console.error('❌ Error:', describeError(err));
     process.exit(1);
 });
