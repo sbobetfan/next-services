@@ -257,6 +257,19 @@
         }
       ]
     },
+    "rotherham": {
+      "name": "Rotherham",
+      "fuel_finder": [
+        {
+          "node_id": "d5542f39b3c82e14e599cd0a06cf451a496757c52d7d8adbaa0af92948e5ea07",
+          "trading_name": "WELCOME BREAK ROTHERHAM FORECOURT",
+          "brand": "WELCOME BREAK",
+          "postcode": "S60 4EQ",
+          "direction": null,
+          "matched_by": "manual"
+        }
+      ]
+    },
     "skelton-lake": {
       "name": "Skelton Lake",
       "fuel_finder": [
@@ -482,6 +495,19 @@
           "postcode": "CF72 8SA",
           "distance_km": 0,
           "direction": "Westbound"
+        }
+      ]
+    },
+    "chieveley": {
+      "name": "Chieveley",
+      "fuel_finder": [
+        {
+          "node_id": "96e1609c7caeb3807e6bd2608f627e8a8944a0851410ecb588e022df5a024d43",
+          "trading_name": "CHIEVELEY SERVICE AREA",
+          "brand": "BP",
+          "postcode": "RG18 9XX",
+          "direction": null,
+          "matched_by": "manual"
         }
       ]
     },
@@ -948,6 +974,32 @@
         }
       ]
     },
+    "lymm": {
+      "name": "Lymm",
+      "fuel_finder": [
+        {
+          "node_id": "05367bf5c6b6c34e55fd29fd5fd2427154813e50be0d8c92f56d11cf2cbdcf14",
+          "trading_name": "LYMM BP SERVICE AREA",
+          "brand": "BP",
+          "postcode": "WA13 0SP",
+          "direction": null,
+          "matched_by": "manual"
+        }
+      ]
+    },
+    "rugby": {
+      "name": "Rugby",
+      "fuel_finder": [
+        {
+          "node_id": "4c7479481b99319cc2adfc0579e78701de866a09624a9d555fde6d1662ad60d2",
+          "trading_name": "RUGBY SERVICE AREA",
+          "brand": "BP",
+          "postcode": "CV23 0EZ",
+          "direction": null,
+          "matched_by": "manual"
+        }
+      ]
+    },
     "sandbach": {
       "name": "Sandbach",
       "fuel_finder": [
@@ -1037,6 +1089,27 @@
         }
       ]
     },
+    "todhills": {
+      "name": "Todhills",
+      "fuel_finder": [
+        {
+          "node_id": "443787328b3a979600319d552faa74cb8c23e9a554139723c360e3402229f988",
+          "trading_name": "SHELL CARLISLE NORTH",
+          "brand": "SHELL",
+          "postcode": "CA6 4HA",
+          "direction": "Northbound",
+          "matched_by": "manual"
+        },
+        {
+          "node_id": "6dcc4ebe118c5bc8fd58e11428cf2646ff7c408d5717bc3d0a64f124e8cdacc6",
+          "trading_name": "THE MOSS MWSA CONNECT",
+          "brand": "BP",
+          "postcode": "CA6 4HA",
+          "direction": "Southbound",
+          "matched_by": "manual"
+        }
+      ]
+    },
     "norton-canes": {
       "name": "Norton Canes",
       "fuel_finder": [
@@ -1047,6 +1120,27 @@
           "postcode": "WS11 9UX",
           "distance_km": 0.16,
           "direction": null
+        }
+      ]
+    },
+    "heart-of-scotland": {
+      "name": "Heart of Scotland",
+      "fuel_finder": [
+        {
+          "node_id": "012368b48645ba5ce26ba21bd71fc3d334865cf2e069caec1545d32a88f4888c",
+          "trading_name": "HARTHILL NORTH SF CONNECT MWSA",
+          "brand": "BP",
+          "postcode": "ML7 5TT",
+          "direction": "Eastbound",
+          "matched_by": "manual"
+        },
+        {
+          "node_id": "51acc40c0bdbff3f7877a12e40dc3f941becae7846f32d1c286494fc502f5224",
+          "trading_name": "HARTHILL SOUTH SF CONNECT MWSA",
+          "brand": "BP",
+          "postcode": "ML7 5TT",
+          "direction": "Westbound",
+          "matched_by": "manual"
         }
       ]
     },
@@ -1086,6 +1180,19 @@
           "postcode": "DN8 5GS",
           "distance_km": 1.27,
           "direction": null
+        }
+      ]
+    },
+    "folkestone": {
+      "name": "Folkestone",
+      "fuel_finder": [
+        {
+          "node_id": "68239c15af9af7897c340290a93c41cb077ced6b89a20b5d1719f71a9c81833b",
+          "trading_name": "SHELL CHANNEL GATEWAY",
+          "brand": "SHELL",
+          "postcode": "CT21 4GH",
+          "direction": null,
+          "matched_by": "manual"
         }
       ]
     },
@@ -1451,6 +1558,19 @@
         }
       ]
     },
+    "cairn-lodge": {
+      "name": "Cairn Lodge",
+      "fuel_finder": [
+        {
+          "node_id": "84567604f260dbaad18e05d93f64442ee7f66e40da85580f163736159304d3b4",
+          "trading_name": "Cairn Lodge Services",
+          "brand": "Shell",
+          "postcode": "ML11 0RJ",
+          "direction": null,
+          "matched_by": "manual"
+        }
+      ]
+    },
     "hamilton": {
       "name": "Hamilton",
       "fuel_finder": [
@@ -1461,6 +1581,19 @@
           "postcode": "ML3 6JW",
           "distance_km": 0.12,
           "direction": "Northbound"
+        }
+      ]
+    },
+    "old-inns": {
+      "name": "Old Inns",
+      "fuel_finder": [
+        {
+          "node_id": "bce395a98b67135aaa7d35d63a4ff3c4b74f595a72f7def37aa0ae40a8814f0d",
+          "trading_name": "SHELL CO-OP OLD INNS",
+          "brand": "SHELL",
+          "postcode": "G68 0JB",
+          "direction": null,
+          "matched_by": "manual"
         }
       ]
     },

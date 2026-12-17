@@ -1161,6 +1161,91 @@
     }
   },
   {
+    "id": "rotherham",
+    "name": "Rotherham",
+    "motorway": "M1",
+    "operatorName": "Welcome Break",
+    "postcode": "S60 4EQ",
+    "latitude": 53.398305,
+    "longitude": -1.352482,
+    "what3words": "decay.pops.could",
+    "url": "https://motorwayservices.uk/Rotherham",
+    "amenities": [
+      "food",
+      "shops",
+      "changing_places",
+      "showers",
+      "playground",
+      "picnic_area",
+      "car_wash",
+      "ev_charging",
+      "fuel",
+      "toilets"
+    ],
+    "details": {
+      "foodAndDrink": [
+        {
+          "name": "Burger King"
+        },
+        {
+          "name": "Chopstix Noodle Bar"
+        },
+        {
+          "name": "KFC"
+        },
+        {
+          "name": "Pret A Manger"
+        },
+        {
+          "name": "Starbucks"
+        },
+        {
+          "name": "The Good Breakfast"
+        },
+        {
+          "name": "Starbucks Drive Thru"
+        },
+        {
+          "name": "Krispy Kreme"
+        },
+        {
+          "name": "Slush Puppie"
+        },
+        {
+          "name": "Squashies Thickshakes"
+        },
+        {
+          "name": "Starbucks on the Go"
+        }
+      ],
+      "shops": [
+        {
+          "name": "Little Waitrose & Partners"
+        },
+        {
+          "name": "WHSmith"
+        }
+      ],
+      "evCharging": {
+        "networks": [
+          "Applegreen Electric",
+          "Tesla Supercharger"
+        ],
+        "maxKilowatts": 400,
+        "connectorTypes": [
+          "CCS"
+        ],
+        "totalBays": null
+      },
+      "fuel": {
+        "brands": [
+          "Welcome Break"
+        ],
+        "hgvLane": true
+      }
+    }
+  },
+  {
     "id": "skelton-lake",
     "name": "Skelton Lake",
     "motorway": "M1",
@@ -2117,6 +2202,88 @@
           "GRIDSERVE Electric Highway HPC"
         ],
         "maxKilowatts": 350,
+        "connectorTypes": [
+          "CCS",
+          "CHAdeMO",
+          "Type 2"
+        ],
+        "totalBays": null
+      },
+      "fuel": {
+        "brands": [
+          "BP"
+        ],
+        "hgvLane": null
+      }
+    }
+  },
+  {
+    "id": "chieveley",
+    "name": "Chieveley",
+    "motorway": "M4",
+    "operatorName": "Moto",
+    "postcode": "RG18 9XX",
+    "latitude": 51.449359,
+    "longitude": -1.310194,
+    "what3words": "under.amicably.morphing",
+    "url": "https://motorwayservices.uk/Chieveley",
+    "amenities": [
+      "food",
+      "shops",
+      "accommodation",
+      "showers",
+      "playground",
+      "car_wash",
+      "ev_charging",
+      "fuel",
+      "toilets"
+    ],
+    "details": {
+      "foodAndDrink": [
+        {
+          "name": "Burger King"
+        },
+        {
+          "name": "Costa Coffee"
+        },
+        {
+          "name": "Greggs"
+        },
+        {
+          "name": "KFC"
+        },
+        {
+          "name": "Pret A Manger"
+        },
+        {
+          "name": "Costa Express"
+        },
+        {
+          "name": "f'real Milkshakes"
+        },
+        {
+          "name": "Krispy Kreme"
+        },
+        {
+          "name": "M&S Coffee to Go"
+        }
+      ],
+      "shops": [
+        {
+          "name": "M&S Food"
+        },
+        {
+          "name": "WHSmith"
+        }
+      ],
+      "accommodation": {
+        "name": "Travelodge"
+      },
+      "evCharging": {
+        "networks": [
+          "GRIDSERVE Electric Highway HPC"
+        ],
+        "maxKilowatts": 400,
         "connectorTypes": [
           "CCS",
           "CHAdeMO",
@@ -4250,6 +4417,171 @@
     }
   },
   {
+    "id": "lymm",
+    "name": "Lymm",
+    "motorway": "M6",
+    "operatorName": "Moto",
+    "postcode": "WA13 0SP",
+    "latitude": 53.358981,
+    "longitude": -2.504365,
+    "what3words": "grit.clubbing.tweeted",
+    "url": "https://motorwayservices.uk/Lymm",
+    "amenities": [
+      "food",
+      "shops",
+      "accommodation",
+      "changing_places",
+      "showers",
+      "playground",
+      "car_wash",
+      "ev_charging",
+      "fuel",
+      "toilets"
+    ],
+    "details": {
+      "foodAndDrink": [
+        {
+          "name": "Costa Coffee"
+        },
+        {
+          "name": "Greggs"
+        },
+        {
+          "name": "KFC"
+        },
+        {
+          "name": "McDonald's Drive Thru"
+        },
+        {
+          "name": "Costa Express"
+        },
+        {
+          "name": "Krispy Kreme"
+        },
+        {
+          "name": "M&S Coffee to Go"
+        }
+      ],
+      "shops": [
+        {
+          "name": "Barber Shop"
+        },
+        {
+          "name": "The CB Shack Trucking Shop"
+        },
+        {
+          "name": "M&S Food"
+        },
+        {
+          "name": "WHSmith"
+        }
+      ],
+      "accommodation": {
+        "name": "Warrington M6 Motel"
+      },
+      "evCharging": {
+        "networks": [
+          "GRIDSERVE Electric Highway HPC",
+          "Tesla Supercharger"
+        ],
+        "maxKilowatts": 400,
+        "connectorTypes": [
+          "CCS",
+          "CHAdeMO"
+        ],
+        "totalBays": null
+      },
+      "fuel": {
+        "brands": [
+          "BP"
+        ],
+        "hgvLane": null
+      }
+    }
+  },
+  {
+    "id": "rugby",
+    "name": "Rugby",
+    "motorway": "M6",
+    "operatorName": "Moto",
+    "postcode": "CV23 0EZ",
+    "latitude": 52.41049,
+    "longitude": -1.248467,
+    "what3words": "beams.youth.easy",
+    "url": "https://motorwayservices.uk/Rugby",
+    "amenities": [
+      "food",
+      "shops",
+      "changing_places",
+      "showers",
+      "playground",
+      "picnic_area",
+      "car_wash",
+      "ev_charging",
+      "fuel",
+      "toilets"
+    ],
+    "details": {
+      "foodAndDrink": [
+        {
+          "name": "Burger King"
+        },
+        {
+          "name": "Costa Coffee"
+        },
+        {
+          "name": "Greggs"
+        },
+        {
+          "name": "KFC"
+        },
+        {
+          "name": "Pret A Manger"
+        },
+        {
+          "name": "Costa Express"
+        },
+        {
+          "name": "f'real Milkshakes"
+        },
+        {
+          "name": "Krispy Kreme"
+        },
+        {
+          "name": "M&S Coffee to Go"
+        },
+        {
+          "name": "Costa Drive Thru"
+        }
+      ],
+      "shops": [
+        {
+          "name": "M&S Food"
+        },
+        {
+          "name": "WHSmith"
+        }
+      ],
+      "evCharging": {
+        "networks": [
+          "GRIDSERVE Electric Highway HPC",
+          "Tesla Supercharger"
+        ],
+        "maxKilowatts": 360,
+        "connectorTypes": [
+          "CCS"
+        ],
+        "totalBays": null
+      },
+      "fuel": {
+        "brands": [
+          "BP"
+        ],
+        "hgvLane": null
+      }
+    }
+  },
+  {
     "id": "sandbach",
     "name": "Sandbach",
     "motorway": "M6",
@@ -4602,6 +4934,55 @@
     }
   },
   {
+    "id": "todhills",
+    "name": "Todhills",
+    "motorway": "M6",
+    "operatorName": "Moto",
+    "postcode": "CA6 4HA",
+    "latitude": 54.951345,
+    "longitude": -2.979286,
+    "what3words": null,
+    "url": "https://motorwayservices.uk/Todhills",
+    "amenities": [
+      "food",
+      "accommodation",
+      "changing_places",
+      "ev_charging",
+      "fuel",
+      "toilets"
+    ],
+    "details": {
+      "foodAndDrink": [
+        {
+          "name": "Costa Coffee"
+        }
+      ],
+      "accommodation": {
+        "name": "Travelodge"
+      },
+      "evCharging": {
+        "networks": [
+          "GRIDSERVE Electric Highway",
+          "Tesla Supercharger"
+        ],
+        "maxKilowatts": 350,
+        "connectorTypes": [
+          "CCS",
+          "CHAdeMO",
+          "Type 2"
+        ],
+        "totalBays": null
+      },
+      "fuel": {
+        "brands": [
+          "Shell",
+          "BP"
+        ],
+        "hgvLane": null
+      }
+    }
+  },
+  {
     "id": "norton-canes",
     "name": "Norton Canes",
     "motorway": "M6 Toll",
@@ -4674,6 +5055,53 @@
           "CCS",
           "CHAdeMO",
           "Type 2"
+        ],
+        "totalBays": null
+      },
+      "fuel": {
+        "brands": [
+          "BP"
+        ],
+        "hgvLane": null
+      }
+    }
+  },
+  {
+    "id": "heart-of-scotland",
+    "name": "Heart of Scotland",
+    "motorway": "M8",
+    "operatorName": "BP",
+    "postcode": "ML7 5TT",
+    "latitude": 55.863614,
+    "longitude": -3.759618,
+    "what3words": null,
+    "url": "https://motorwayservices.uk/Heart_of_Scotland",
+    "amenities": [
+      "food",
+      "shops",
+      "ev_charging",
+      "fuel",
+      "toilets"
+    ],
+    "details": {
+      "foodAndDrink": [
+        {
+          "name": "Wild Bean Café"
+        }
+      ],
+      "shops": [
+        {
+          "name": "M&S Food"
+        }
+      ],
+      "evCharging": {
+        "networks": [
+          "bp pulse"
+        ],
+        "maxKilowatts": 150,
+        "connectorTypes": [
+          "CCS",
+          "CHAdeMO"
         ],
         "totalBays": null
       },
@@ -4924,6 +5352,86 @@
       "fuel": {
         "brands": [
           "BP"
+        ],
+        "hgvLane": null
+      }
+    }
+  },
+  {
+    "id": "folkestone",
+    "name": "Folkestone",
+    "motorway": "M20",
+    "operatorName": "Stop 24",
+    "postcode": "CT21 4BL",
+    "latitude": 51.094934,
+    "longitude": 1.044851,
+    "what3words": "puff.pigment.salary",
+    "url": "https://motorwayservices.uk/Folkestone",
+    "amenities": [
+      "food",
+      "shops",
+      "changing_places",
+      "showers",
+      "picnic_area",
+      "car_wash",
+      "ev_charging",
+      "fuel",
+      "toilets"
+    ],
+    "details": {
+      "foodAndDrink": [
+        {
+          "name": "The Breakfast Club"
+        },
+        {
+          "name": "Burnett's Fish and Chips"
+        },
+        {
+          "name": "Don Air Pizza & Kebabs"
+        },
+        {
+          "name": "KFC"
+        },
+        {
+          "name": "Noodle Stop"
+        },
+        {
+          "name": "Subway"
+        },
+        {
+          "name": "Costa Express"
+        },
+        {
+          "name": "Krispy Kreme"
+        },
+        {
+          "name": "Costa Drive Thru"
+        },
+        {
+          "name": "McDonald's Drive Thru"
+        }
+      ],
+      "shops": [
+        {
+          "name": "WHSmith"
+        }
+      ],
+      "evCharging": {
+        "networks": [
+          "GRIDSERVE Electric Highway HPC",
+          "IONITY"
+        ],
+        "maxKilowatts": 360,
+        "connectorTypes": [
+          "CCS",
+          "CHAdeMO",
+          "Type 2"
+        ],
+        "totalBays": null
+      },
+      "fuel": {
+        "brands": [
+          "Shell"
         ],
         "hgvLane": null
       }
@@ -6858,6 +7366,64 @@
     }
   },
   {
+    "id": "cairn-lodge",
+    "name": "Cairn Lodge",
+    "motorway": "M74",
+    "operatorName": "Westmorland",
+    "postcode": "ML11 0RJ",
+    "latitude": 55.583985,
+    "longitude": -3.823484,
+    "what3words": "received.topical.signed",
+    "url": "https://motorwayservices.uk/Cairn_Lodge",
+    "amenities": [
+      "food",
+      "shops",
+      "changing_places",
+      "showers",
+      "playground",
+      "ev_charging",
+      "fuel",
+      "toilets"
+    ],
+    "details": {
+      "foodAndDrink": [
+        {
+          "name": "Kitchen"
+        },
+        {
+          "name": "Quick Kitchen"
+        }
+      ],
+      "shops": [
+        {
+          "name": "Farm Shop"
+        },
+        {
+          "name": "Cheese Counter"
+        },
+        {
+          "name": "Gelato Counter"
+        }
+      ],
+      "evCharging": {
+        "networks": [
+          "Westmorland Charging"
+        ],
+        "maxKilowatts": 150,
+        "connectorTypes": [
+          "CCS"
+        ],
+        "totalBays": null
+      },
+      "fuel": {
+        "brands": [
+          "Shell"
+        ],
+        "hgvLane": null
+      }
+    }
+  },
+  {
     "id": "hamilton",
     "name": "Hamilton",
     "motorway": "M74",
@@ -6915,6 +7481,38 @@
       "fuel": {
         "brands": [
           "Esso"
+        ],
+        "hgvLane": null
+      }
+    }
+  },
+  {
+    "id": "old-inns",
+    "name": "Old Inns",
+    "motorway": "M80",
+    "operatorName": "Shell",
+    "postcode": "G68 0BJ",
+    "latitude": 55.967557,
+    "longitude": -3.96979,
+    "what3words": "fend.handy.edge",
+    "url": "https://motorwayservices.uk/Old_Inns",
+    "amenities": [
+      "food",
+      "fuel",
+      "toilets"
+    ],
+    "details": {
+      "foodAndDrink": [
+        {
+          "name": "Casa di Milano"
+        },
+        {
+          "name": "Old Inns Café"
+        }
+      ],
+      "fuel": {
+        "brands": [
+          "Shell"
         ],
         "hgvLane": null
       }
